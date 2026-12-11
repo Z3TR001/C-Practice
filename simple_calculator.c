@@ -36,7 +36,7 @@ case '/':
     break;
 
 default:
-    printf("Unkown Operator\n");
+    printf("Unknown Operator\n");
 }
 
     return 0;
